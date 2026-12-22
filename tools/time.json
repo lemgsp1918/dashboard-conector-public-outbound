@@ -1,0 +1,22 @@
+{
+  "nome": "Conector Public",
+  "time_ado": "Conector Public - Outbound Cloud Product",
+  "time_id": "52654f1b-c4d5-4864-a2d5-0e604d82069c",
+  "tipos_trabalho": [
+    "Task",
+    "Bug",
+    "Bug API",
+    "Bug ABAP"
+  ],
+  "tipos_demanda": [
+    "Product Backlog Item"
+  ],
+  "query_itens": "472b1577-9530-412a-a086-75ebee4b04c0",
+  "queries": {
+    "Impedimentos Fora da Sprint": "9983440f-10e1-441e-84b6-44b30fc06b96",
+    "Bugs": "025d0011-201b-41cc-ba9f-64a1bdc92ead",
+    "Em Refinamento": "08067b39-d0e4-406c-b303-3d89b1234f96",
+    "Aguardando Homologação": "9fd4026a-d74b-4e58-a1f6-b738e1a6d1d0",
+    "Aguardando Deploy PRD": "f66e4914-9e3a-4542-9f05-73448715357f"
+  }
+}
