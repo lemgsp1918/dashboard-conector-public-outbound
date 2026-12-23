@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T19:29:21-03:00",
+  "atualizado_em": "2026-12-23T12:39:51-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Conector Public)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -13,7 +13,7 @@
       ["Link Azure DevOps", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_sprints/taskboard/Conector%20Public%20-%20Outbound%20Cloud%20Product/4TAX-OUTBOUND/Conector%20Public/VOUT%2026.12.2", ""],
       ["Data Início", "2026-12-17", ""],
       ["Data Fim", "2027-01-01", ""],
-      ["Dia Atual", 4, ""],
+      ["Dia Atual", 5, ""],
       ["Total de Dias", 10, ""],
       ["Impedimentos (qtd.)", 0, ""],
       ["A Fazer (qtd.)", 14, ""],
@@ -21,7 +21,7 @@
       ["Concluído (qtd.)", 1, ""],
       ["Horas Trabalhadas", 32.03, ""],
       ["Horas Planejadas", 315, ""],
-      ["% Tempo Decorrido", "40,0%", ""],
+      ["% Tempo Decorrido", "50,0%", ""],
       ["Total de Itens", 45, ""],
       ["% A Fazer", "31,1%", ""],
       ["% Em Andamento", "66,7%", ""],
@@ -37,7 +37,7 @@
       ["D2", 280.0, 237, -43],
       ["D3", 245.0, 150, -95],
       ["D4", 210.0, 164, -46],
-      ["D5", 175.0, "", ""],
+      ["D5", 175.0, 164, -11],
       ["D6", 140.0, "", ""],
       ["D7", 105.0, "", ""],
       ["D8", 70.0, "", ""],
@@ -154,7 +154,8 @@
       ["2026-12-16", "VOUT 26.12.1", 132, 43.1, 32, 12, 0],
       ["2026-12-18", "VOUT 26.12.2", 315, 22.16, 237, 11, 0],
       ["2026-12-21", "VOUT 26.12.2", 321, 32.03, 150, 11, 0],
-      ["2026-12-22", "VOUT 26.12.2", 343, 32.03, 164, 12, 1]
+      ["2026-12-22", "VOUT 26.12.2", 343, 32.03, 164, 12, 1],
+      ["2026-12-23", "VOUT 26.12.2", 343, 32.03, 164, 12, 1]
     ],
     "Config": [
       ["Parâmetro", "Valor", "Observação"],
