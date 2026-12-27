@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T10:46:52-03:00",
+  "atualizado_em": "2026-12-27T11:00:35-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Conector Public)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -141,7 +141,8 @@
       [4524, "T04 · Proteger os documentos na limpeza pelo par", "Task", "To Do", "", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4520, 4.0, "", 4.0, "", "2026-12-22 13:27", "", "", "2026-12-22", "2026-12-22 13:27", "", "", "2026-12-22 13:27", "", "", ""]
     ],
     "Dependencias": [
-      ["ID A", "Relação", "ID B"]
+      ["ID A", "Relação", "ID B"],
+      [4410, "Predecessor", 4464]
     ],
     "Snapshots": [
       ["Data", "Sprint", "Estimado (h)", "Concluído (h)", "Restante (h)", "Itens no Escopo", "Itens Concluídos"],
