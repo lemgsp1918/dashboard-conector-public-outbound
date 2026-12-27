@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T14:58:36-03:00",
+  "atualizado_em": "2026-12-27T10:09:17-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Conector Public)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -63,21 +63,22 @@
       ["Aguardando Deploy PRD", 3]
     ],
     "Indicadores de Produto": [
-      ["Indicador", "Valor Atual", "Meta", "Unidade"],
-      ["Percentual de Completude de Features", "", 100, "%"],
-      ["Features Entregues no Trimestre", "", "", "itens"]
+      ["Indicador", "Valor Atual", "Meta", "Unidade", "Detalhe"],
+      ["Total de Features", 9, "", "", "1 concluídas, 8 em aberto"],
+      ["Percentual de Completude de Features", 11.1, 100, "%", "1 de 9 Features concluídas. Cards encerrados: 25 de 53"],
+      ["Features Entregues no Trimestre", "", "", "itens", ""]
     ],
     "Features": [
-      ["ID", "Título", "Status", "Progresso", "Link"],
-      [2887, "Monitor de requisições", "Concluído", 100, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/2887/?view=edit"],
-      [3006, "Arquitetura/DC-e versão 1", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3006/?view=edit"],
-      [3007, "MDF-e", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3007/?view=edit"],
-      [3008, "NF-e", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3008/?view=edit"],
-      [3745, "Conector Core", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3745/?view=edit"],
-      [3750, "Apps de configuração", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3750/?view=edit"],
-      [3757, "Monitor", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3757/?view=edit"],
-      [4117, "NFE ABI", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/4117/?view=edit"],
-      [4451, "NFSe", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/4451/?view=edit"]
+      ["ID", "Título", "Status", "Progresso", "Link", "Cards Encerrados", "Cards Total"],
+      [2887, "Monitor de requisições", "Concluído", 100, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/2887/?view=edit", 1, 1],
+      [3006, "Arquitetura/DC-e versão 1", "New", 83, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3006/?view=edit", 20, 24],
+      [3007, "MDF-e", "New", 0, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3007/?view=edit", 0, 2],
+      [3008, "NF-e", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3008/?view=edit", 0, 0],
+      [3745, "Conector Core", "New", 0, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3745/?view=edit", 0, 1],
+      [3750, "Apps de configuração", "New", 14, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3750/?view=edit", 1, 7],
+      [3757, "Monitor", "New", 25, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3757/?view=edit", 1, 4],
+      [4117, "NFE ABI", "New", 8, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/4117/?view=edit", 1, 13],
+      [4451, "NFSe", "New", 100, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/4451/?view=edit", 1, 1]
     ],
     "Itens": [
       ["ID", "Título", "Tipo", "Estado", "Responsável", "Equipe", "Sprint", "ID Pai", "Estimativa Original (h)", "Trabalho Concluído (h)", "Trabalho Restante (h)", "Atividade", "Data Criação", "Data Início", "Data Conclusão", "Data Entrada na Sprint", "Última Atualização", "Link", "Acordo da Sprint", "Data Mudança de Estado", "Prioridade", "Sprints Anteriores", "Motivo do Carry-over"],
