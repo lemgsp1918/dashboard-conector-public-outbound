@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T14:40:05-03:00",
+  "atualizado_em": "2026-12-29T08:40:05-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Conector Public)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -14,19 +14,19 @@
       ["Link Azure DevOps", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_sprints/taskboard/Conector%20Public%20-%20Outbound%20Cloud%20Product/4TAX-OUTBOUND/Conector%20Public/VOUT%2026.12.2", ""],
       ["Data Início", "2026-12-17", ""],
       ["Data Fim", "2027-01-01", ""],
-      ["Dia Atual", 6, ""],
+      ["Dia Atual", 7, ""],
       ["Total de Dias", 8, ""],
       ["Impedimentos (qtd.)", 0, ""],
-      ["A Fazer (qtd.)", 14, ""],
+      ["A Fazer (qtd.)", 9, ""],
       ["Em Andamento (qtd.)", 30, ""],
-      ["Concluído (qtd.)", 1, ""],
+      ["Concluído (qtd.)", 6, ""],
       ["Horas Trabalhadas", 32.03, ""],
       ["Horas Planejadas", 315, ""],
-      ["% Tempo Decorrido", "75,0%", ""],
+      ["% Tempo Decorrido", "87,5%", ""],
       ["Total de Itens", 45, ""],
-      ["% A Fazer", "31,1%", ""],
+      ["% A Fazer", "20,0%", ""],
       ["% Em Andamento", "66,7%", ""],
-      ["% Concluído", "2,2%", ""],
+      ["% Concluído", "13,3%", ""],
       ["% Horas Utilizadas", "10,2%", ""]
     ],
     "Impedimentos": [
@@ -40,13 +40,13 @@
       ["D4", 180.0, 164, -16],
       ["D5", 135.0, 164, 29],
       ["D6", 90.0, 164, 74],
-      ["D7", 45.0, "", ""],
+      ["D7", 45.0, 104, 59],
       ["D8", 0.0, "", ""]
     ],
     "Velocity": [
       ["Sprint", "Planejado", "Concluído", "Concluído c/ Atraso", "Incompleto", "Total Entregue", "% Entrega"],
       ["VOUT 26.12.1", 36, 43.1, 0, 16, 59.1, "164%"],
-      ["VOUT 26.12.2", 315, 32.03, 0, 75, 107.03, "34%"]
+      ["VOUT 26.12.2", 315, 32.03, 0, 51, 83.03, "26%"]
     ],
     "CycleTime": [
       ["Sprint", "Cycle Time (dias)"]
@@ -65,7 +65,7 @@
     "Indicadores de Produto": [
       ["Indicador", "Valor Atual", "Meta", "Unidade", "Detalhe"],
       ["Total de Features", 9, "", "", "1 concluídas, 8 em aberto"],
-      ["Percentual de Completude de Features", 11.1, 100, "%", "1 de 9 Features concluídas. Cards encerrados: 25 de 53"],
+      ["Percentual de Completude de Features", 11.1, 100, "%", "1 de 9 Features concluídas. Cards encerrados: 26 de 53"],
       ["Features Entregues no Trimestre", 1, "", "itens", "4º trimestre de 2026 (out. a dez.)"]
     ],
     "Features": [
@@ -77,7 +77,7 @@
       [3745, "Conector Core", "New", 0, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3745/?view=edit", 0, 1],
       [3750, "Apps de configuração", "New", 14, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3750/?view=edit", 1, 7],
       [3757, "Monitor", "New", 25, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3757/?view=edit", 1, 4],
-      [4117, "NFE ABI", "New", 8, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/4117/?view=edit", 1, 13],
+      [4117, "NFE ABI", "New", 15, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/4117/?view=edit", 2, 13],
       [4451, "NFSe", "New", 100, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/4451/?view=edit", 1, 1]
     ],
     "Itens": [
@@ -94,22 +94,22 @@
       [4178, "09 Ação de PDF e XML da NF-e ABI no monitor", "Product Backlog Item", "Desenvolvimento", "", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4117, "", "", "", "", "2026-12-09 09:32", "2026-12-17 13:56", "", "2026-12-17", "2026-12-17 13:56", "", "", "2026-12-17 13:56", "", "", ""],
       [4179, "T09 — Ação de PDF e XML da NF-e ABI no monitor", "Task", "Revisão Técnica", "", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4178, 4.0, 0.13, 0.0, "", "2026-12-09 09:32", "2026-12-14 15:31", "", "2026-12-17", "2026-12-17 13:47", "", "", "2026-12-14 15:39", "", "", ""],
       [4213, "NF-e ABI · Decisões de desenvolvimento e commit ABAP", "Task", "To Do", "", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4141, 4.0, "", 4.0, "", "2026-12-10 16:21", "", "", "2026-12-11", "2026-12-17 13:46", "", "", "2026-12-10 16:21", "", "", ""],
-      [4384, "Situação em ícone e colunas de XML e PDF no monitor do outbound", "Product Backlog Item", "Pronta para Sprint", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 3757, "", "", "", "", "2026-12-16 18:06", "2026-12-16 18:41", "", "2026-12-17", "2026-12-17 13:47", "", "", "2026-12-16 18:41", "", "", ""],
-      [4385, "T01 — O cliente do ORBIT repassa o PDF sem interpretá-lo", "Task", "To Do", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4384, 4.0, "", 4.0, "", "2026-12-16 18:06", "", "", "2026-12-17", "2026-12-17 13:47", "", "", "2026-12-16 18:06", "", "", ""],
-      [4386, "T02 — XML e PDF seguem a mesma regra, e a DC-e passa a ter PDF", "Task", "To Do", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4384, 4.0, "", 4.0, "", "2026-12-16 18:06", "", "", "2026-12-17", "2026-12-17 13:47", "", "", "2026-12-16 18:06", "", "", ""],
-      [4387, "T03 — A lista mostra a situação, o XML e o PDF em ícones", "Task", "To Do", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4384, 6.0, "", 6.0, "", "2026-12-16 18:06", "", "", "2026-12-17", "2026-12-17 13:47", "", "", "2026-12-16 18:06", "", "", ""],
+      [4384, "Situação em ícone e colunas de XML e PDF no monitor do outbound", "Product Backlog Item", "Desenvolvimento", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 3757, "", "", "", "", "2026-12-16 18:06", "2026-12-16 18:41", "", "2026-12-17", "2026-12-28 15:51", "", "", "2026-12-28 15:51", "", "", ""],
+      [4385, "T01 — O cliente do ORBIT repassa o PDF sem interpretá-lo", "Task", "Done", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4384, 4.0, "", "", "", "2026-12-16 18:06", "2026-12-28 15:51", "2026-12-28 18:26", "2026-12-17", "2026-12-28 18:26", "", "", "2026-12-28 18:26", "", "", ""],
+      [4386, "T02 — XML e PDF seguem a mesma regra, e a DC-e passa a ter PDF", "Task", "Done", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4384, 4.0, "", "", "", "2026-12-16 18:06", "2026-12-28 15:51", "2026-12-28 18:33", "2026-12-17", "2026-12-28 18:33", "", "", "2026-12-28 18:33", "", "", ""],
+      [4387, "T03 — A lista mostra a situação, o XML e o PDF em ícones", "Task", "Done", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4384, 6.0, "", "", "", "2026-12-16 18:06", "2026-12-28 15:51", "2026-12-28 18:26", "2026-12-17", "2026-12-28 18:26", "", "", "2026-12-28 18:26", "", "", ""],
       [4388, "T04 — Os botões de XML e PDF saem da barra", "Task", "To Do", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4384, 1.0, "", 1.0, "", "2026-12-16 18:06", "", "", "2026-12-17", "2026-12-17 13:47", "", "", "2026-12-16 18:06", "", "", ""],
-      [4391, "11 MODEL vazio processa todos os modelos configurados", "Product Backlog Item", "Pronta para Sprint", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4117, "", "", "", "", "2026-12-16 18:58", "2026-12-16 19:00", "", "2026-12-17", "2026-12-17 13:47", "", "", "2026-12-16 19:00", "", "", ""],
+      [4391, "11 MODEL vazio processa todos os modelos configurados", "Product Backlog Item", "Done", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4117, "", "", "", "", "2026-12-16 18:58", "2026-12-16 19:00", "2026-12-28 18:26", "2026-12-17", "2026-12-28 18:26", "", "", "2026-12-28 18:26", "", "", ""],
       [4394, "T01 — Lote misto e recusa 501 no cliente", "Task", "To Do", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 3603, 6.0, "", 6.0, "", "2026-12-16 18:58", "", "", "2026-12-17", "2026-12-17 13:46", "", "", "2026-12-16 18:58", "", "", ""],
       [4395, "T02 — Mensagens que explicam as recusas", "Task", "Em andamento", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 3603, 4.0, "", 4.0, "", "2026-12-16 18:58", "2026-12-16 19:00", "", "2026-12-17", "2026-12-17 13:50", "", "", "2026-12-16 19:00", "", "", ""],
       [4396, "T03 — Edição dos eventos", "Task", "Em andamento", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 3603, 16.0, "", 16.0, "", "2026-12-16 18:58", "2026-12-16 19:00", "", "2026-12-17", "2026-12-17 13:50", "", "", "2026-12-16 19:00", "", "", ""],
       [4397, "T04 — Ajuda de valores no Editar", "Task", "Em andamento", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 3603, 6.0, "", 6.0, "", "2026-12-16 18:58", "2026-12-16 19:00", "", "2026-12-17", "2026-12-17 13:50", "", "", "2026-12-16 19:00", "", "", ""],
       [4398, "T05 — Autorização específica para editar", "Task", "Em andamento", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 3603, 12.0, "", 12.0, "", "2026-12-16 18:58", "2026-12-16 19:00", "", "2026-12-17", "2026-12-17 13:50", "", "", "2026-12-16 19:00", "", "", ""],
       [4399, "T06 — Link da J1B3N validado no cliente", "Task", "Em Testes Técnicos", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 3603, 2.0, "", 2.0, "", "2026-12-16 18:58", "2026-12-16 19:00", "", "2026-12-17", "2026-12-17 13:51", "", "", "2026-12-16 19:00", "", "", ""],
-      [4401, "T08 — Histórico: vínculo e captura das mensagens", "Task", "Em Testes Técnicos", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 3603, 24.0, "", 24.0, "", "2026-12-16 18:58", "2026-12-16 19:00", "", "2026-12-17", "2026-12-17 13:51", "", "", "2026-12-16 19:00", "", "", ""],
+      [4401, "T08 — Histórico: vínculo e captura das mensagens", "Task", "Em Testes Técnicos", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 3603, 24.0, "", 0.0, "", "2026-12-16 18:58", "2026-12-16 19:00", "", "2026-12-17", "2026-12-28 15:51", "", "", "2026-12-16 19:00", "", "", ""],
       [4402, "T09 — Histórico: diálogo e página no monitor", "Task", "To Do", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 3603, 16.0, "", 16.0, "", "2026-12-16 18:58", "", "", "2026-12-17", "2026-12-17 13:46", "", "", "2026-12-16 18:58", "", "", ""],
       [4403, "T10 — Medições de escala do histórico", "Task", "To Do", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 3603, 4.0, "", 4.0, "", "2026-12-16 18:58", "", "", "2026-12-17", "2026-12-17 13:46", "", "", "2026-12-16 18:58", "", "", ""],
-      [4407, "T11 — MODEL vazio processa todos os modelos configurados", "Task", "To Do", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4391, 12.0, "", 12.0, "", "2026-12-16 18:58", "", "", "2026-12-17", "2026-12-17 13:47", "", "", "2026-12-16 18:58", "", "", ""],
+      [4407, "T11 — MODEL vazio processa todos os modelos configurados", "Task", "Done", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4391, 12.0, "", "", "", "2026-12-16 18:58", "2026-12-28 15:51", "2026-12-28 18:26", "2026-12-17", "2026-12-28 18:26", "", "", "2026-12-28 18:26", "", "", ""],
       [4410, "BAdI do outbound para o cliente enriquecer o payload da NF-e ABI", "Product Backlog Item", "Desenvolvimento", "Italo Santos", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4117, "", "", "", "", "2026-12-16 19:23", "2026-12-17 13:56", "", "2026-12-17", "2026-12-17 13:56", "", "", "2026-12-17 13:56", "", "", ""],
       [4411, "T01 — Provas do contrato da BAdI", "Task", "Revisão Técnica", "Italo Santos", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4410, 4.0, 14.57, 0.0, "", "2026-12-16 19:23", "2026-12-17 11:38", "", "2026-12-17", "2026-12-18 02:13", "", "", "2026-12-18 02:12", "", "", ""],
       [4412, "T02 — De/para dos campos novos da NF-e ABI", "Task", "Revisão Técnica", "Italo Santos", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4410, 6.0, 0.36, 0.0, "", "2026-12-16 19:23", "2026-12-18 02:18", "", "2026-12-17", "2026-12-18 02:40", "", "", "2026-12-18 02:40", "", "", ""],
@@ -123,14 +123,14 @@
       [4420, "T10 — Homologação com a implementação de exemplo", "Task", "Em andamento", "Italo Santos", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4410, 6.0, "", 6.0, "", "2026-12-16 19:23", "2026-12-19 14:32", "", "2026-12-17", "2026-12-19 14:32", "", "", "2026-12-19 14:32", "", "", ""],
       [4421, "T11 — Liberação em C1", "Task", "Revisão Técnica", "Italo Santos", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4410, 2.0, 1.17, 0.0, "", "2026-12-16 19:23", "2026-12-19 15:13", "", "2026-12-17", "2026-12-19 16:24", "", "", "2026-12-19 16:23", "", "", ""],
       [4422, "T12 — Prova no sistema de destino e página da wiki", "Task", "Em andamento", "Italo Santos", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4410, 5.0, "", 5.0, "", "2026-12-16 19:23", "2026-12-19 15:13", "", "2026-12-17", "2026-12-19 15:13", "", "", "2026-12-19 15:13", "", "", ""],
-      [4439, "Testes do orquestrador do outbound (OUTBOUND_RUN) em classes globais", "Product Backlog Item", "New", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 3006, "", "", "", "", "2026-12-17 11:44", "", "", "2026-12-17", "2026-12-17 13:47", "", "", "2026-12-17 11:44", "", "", ""],
+      [4439, "Testes do orquestrador do outbound (OUTBOUND_RUN) em classes globais", "Product Backlog Item", "Desenvolvimento", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 3006, "", "", "", "", "2026-12-17 11:44", "2026-12-28 15:51", "", "2026-12-17", "2026-12-28 15:51", "", "", "2026-12-28 15:51", "", "", ""],
       [4441, "T01 — Prova da herança, lista dos testes e dublês globais", "Task", "Em Testes Técnicos", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4439, 10.0, "", 0.0, "", "2026-12-17 11:44", "2026-12-21 09:46", "", "2026-12-17", "2026-12-21 09:46", "", "", "2026-12-21 09:46", "", "", ""],
       [4442, "T02 — Testes da entrada do job em classes globais", "Task", "Em Testes Técnicos", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4439, 6.0, "", 0.0, "", "2026-12-17 11:44", "2026-12-21 09:46", "", "2026-12-17", "2026-12-21 09:46", "", "", "2026-12-21 09:46", "", "", ""],
       [4443, "T03 — Testes da emissão em classes globais", "Task", "Em Testes Técnicos", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4439, 6.0, "", 0.0, "", "2026-12-17 11:44", "2026-12-21 09:46", "", "2026-12-17", "2026-12-21 09:46", "", "", "2026-12-21 09:46", "", "", ""],
       [4444, "T04 — Testes da consulta de status em classes globais", "Task", "Em Testes Técnicos", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4439, 6.0, "", 0.0, "", "2026-12-17 11:44", "2026-12-21 09:46", "", "2026-12-17", "2026-12-21 09:46", "", "", "2026-12-21 09:46", "", "", ""],
       [4445, "T05 — Testes do cancelamento em classes globais", "Task", "Em Testes Técnicos", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4439, 8.0, "", 0.0, "", "2026-12-17 11:44", "2026-12-21 09:46", "", "2026-12-17", "2026-12-21 09:46", "", "", "2026-12-21 09:46", "", "", ""],
       [4446, "T06 — Testes do histórico no log da nota em classes globais", "Task", "Em Testes Técnicos", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4439, 6.0, "", 0.0, "", "2026-12-17 11:44", "2026-12-21 09:46", "", "2026-12-17", "2026-12-21 09:46", "", "", "2026-12-21 09:46", "", "", ""],
-      [4447, "T07 — Testes da numeração em base global, com a injeção no include", "Task", "To Do", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4439, 10.0, "", 10.0, "", "2026-12-17 11:44", "", "", "2026-12-17", "2026-12-17 13:47", "", "", "2026-12-17 11:44", "", "", ""],
+      [4447, "T07 — Testes da numeração em base global, com a injeção no include", "Task", "Removed", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4439, 10.0, "", "", "", "2026-12-17 11:44", "", "", "2026-12-17", "2026-12-28 15:51", "", "", "2026-12-28 15:51", "", "", ""],
       [4448, "T08 — Troca do include e conferência final", "Task", "Em Testes Técnicos", "Douglas Januário", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4439, 8.0, "", 0.0, "", "2026-12-17 11:44", "2026-12-21 09:47", "", "2026-12-17", "2026-12-21 12:15", "", "", "2026-12-21 12:15", "", "", ""],
       [4452, "[cliente] Retornar ACCESS_KEY da NFS-e no extension do layout customizado", "Product Backlog Item", "Done", "Milena Ciribele", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4451, "", "", "", "", "2026-12-17 11:59", "2026-12-17 12:03", "2026-12-21 15:20", "2026-12-17", "2026-12-21 15:20", "", "Deploy em Produção", "2026-12-21 15:20", "", "", ""],
       [4453, "Análise técnica", "Task", "Done", "Italo Santos", "OUTBOUND\\Conector Public", "VOUT 26.12.2", 4452, 6.0, 2.0, "", "", "2026-12-17 11:59", "2026-12-19 14:54", "2026-12-21 15:20", "2026-12-17", "2026-12-21 15:20", "", "", "2026-12-21 15:20", "", "", ""],
@@ -157,7 +157,8 @@
       ["2026-12-21", "VOUT 26.12.2", 321, 32.03, 150, 11, 0],
       ["2026-12-22", "VOUT 26.12.2", 343, 32.03, 164, 12, 1],
       ["2026-12-23", "VOUT 26.12.2", 343, 32.03, 164, 12, 1],
-      ["2026-12-28", "VOUT 26.12.2", 343, 32.03, 164, 12, 1]
+      ["2026-12-28", "VOUT 26.12.2", 343, 32.03, 164, 12, 1],
+      ["2026-12-29", "VOUT 26.12.2", 343, 32.03, 104, 12, 2]
     ],
     "Config": [
       ["Parâmetro", "Valor", "Observação"],
